@@ -11,6 +11,6 @@ services:
       - key: PORT # ngrok port
         value: 22
       - key: NGROK_TOKEN # ngrok token
-        value: 2TdoE5XVxJWg2oaDYIcGN3IsUnT_68VWQA7NWDw1xqN63KCy9
+        value: 3MzySPW5xpROmO0JhC2Fz99qe7R_29f5YM3eo7U8PJ2fHqNTR
       - key: REGION # ngrok region
         sync: false
